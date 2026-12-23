@@ -63,7 +63,7 @@ import tools.jackson.databind.json.JsonMapper;
 @Extension
 public class TestNgImportPluginExtension implements ReportPortalExtensionPoint, DisposableBean {
 
-  private static final String DEFAULT_PLUGIN_ID = "testng";
+  private static final String DEFAULT_PLUGIN_ID = "plugin-import-testng";
   private static final String PLUGIN_NAME = "TestNG";
   private static final String DESCRIPTION =
       "Reinforce your ReportPortal instance with TestNG Import functionality and easily upload your log files right "
