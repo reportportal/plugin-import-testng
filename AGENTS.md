@@ -4,7 +4,7 @@ This file provides guidance to AI coding agents (Claude Code, Cursor, Codex, Gem
 
 ## What this is
 
-A ReportPortal (pf4j) **import plugin** (`pluginId=testng`) that turns TestNG `testng-results.xml` files (or a zip of them) into a ReportPortal launch. It runs inside ReportPortal `service-api` and compiles against it; it was derived from the ReportPortal plugin template and modelled on the sibling `../plugin-import-junit` project, which is the reference for build/dependency conventions (e.g. the Spring Boot 4 migration was copied from its commit `c1f8e9e`).
+A ReportPortal (pf4j) **import plugin** (`pluginId=plugin-import-testng`) that turns TestNG `testng-results.xml` files (or a zip of them) into a ReportPortal launch. It runs inside ReportPortal `service-api` and compiles against it; it was derived from the ReportPortal plugin template and modelled on the sibling `../plugin-import-junit` project, which is the reference for build/dependency conventions (e.g. the Spring Boot 4 migration was copied from its commit `c1f8e9e`).
 
 ## Commands
 

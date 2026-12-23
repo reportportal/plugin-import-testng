@@ -5,7 +5,7 @@ as a launch.
 
 ## Usage
 
-The plugin registers the common command `import` (plugin id `testng`), which accepts:
+The plugin registers the common command `import` (plugin id `plugin-import-testng`), which accepts:
 
 | Argument      | Required | Description                                                                                  |
 |---------------|----------|----------------------------------------------------------------------------------------------|
